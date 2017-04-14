@@ -2,7 +2,7 @@
 Um Java zu installieren, muss man auf [dieser Seite](https://java.com/de/download/) die sogenannte "Java Runtime Environment (JRE)" downloaden und installieren. Danach hat "informatik-for-kids.jar" bei mir sofort funktioniert.
 
 #### ACHTUNG WICHTIG!!!
-Bei der Installation wird man gefragt, ob man zusätzliches Zeugs installieren möchte (bei mir war es yahoo). Man braucht **GAR NICHTS** von diesem Zusatzzeugs, damit wollen die nur Werbegeld machen. Man muss also darauf achten, dass man den Haken **AUSMACHST**, bevor man auf "weiter" klickt. :)
+Bei der Installation wird man gefragt, ob man zusätzliches Zeugs installieren möchte (bei mir war es yahoo). Man braucht **GAR NICHTS** von diesem Zusatzzeugs, damit wollen die nur Werbegeld machen. Man muss also darauf achten, dass man den Haken **AUSMACHT**, bevor man auf "weiter" klickt. :)
 
 
 ## Was ist die JRE?
