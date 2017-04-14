@@ -6,4 +6,4 @@ Bei der Installation wird man gefragt, ob man zusätzliches Zeugs installieren m
 
 
 ## Was ist die JRE?
-Die JRE ist ein Programm, das es für viele verschiedene Computer gibt und auch viel verwendet wird. Es ist also nichts komisches. :) Es sorgt nur dafür, dass Java-Programme wie unsere ".jar"-Datei auf diesen Computern ausgeführt werden kann, obwohl die Computer so verschieden sind. Das ist also wie ein Klebstoff, mit dem man das selbe Bild auf vielen verschiedenen Wänden aufkleben kannt, egal ob das Holzwände oder Steinwände oder sogar Bäume sind.
+Die JRE ist ein Programm, das es für viele verschiedene Computer gibt und auch viel verwendet wird. Es ist also nichts komisches. :) Es sorgt nur dafür, dass Java-Programme wie unsere ".jar"-Datei auf diesen Computern ausgeführt werden kann, obwohl die Computer so verschieden sind. Das ist also wie ein Klebstoff, mit dem man das selbe Bild auf vielen verschiedenen Wänden aufkleben kann, egal ob das Holzwände oder Steinwände oder sogar Bäume sind.
